@@ -1,0 +1,11 @@
+.demoTag{position:absolute;left:49%;transform:translateX(-50%);white-space:nowrap;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(10px,.8vw,15px);font-weight:600;background:linear-gradient(160deg,#fff,#bfbfbd);color:#191919;padding:.62em 1.1em;border-radius:6px;box-shadow:0 2px 14px #0003}
+.watermark{pointer-events:none;position:absolute;top:48%;left:50%;transform:translate(-50%,-50%) rotate(-12deg);font-weight:600;white-space:nowrap;font-size:6.4cqw;letter-spacing:.18em;color:#ffffff38;text-shadow:0 1px 5px #0001;user-select:none}
+#scene:has(#drawing:not([hidden])) .watermark{display:none}
+@container (max-width:660px){.demoTag{left:58%;font-size:9px;letter-spacing:.07em;padding:6px}}
+@container (max-width:480px){.demoTag{position:static;transform:none;margin-right:auto;font-size:8px;letter-spacing:.04em}.tools #mode{gap:4px;padding:0 6px;font-size:11px}.tools #mode svg:first-child{display:none}.tools #plan,.tools #expand{padding:0 6px}.tools{gap:4px}}
+@container (max-width:340px){.tools #mode{font-size:10px;padding:0 2px}.tools #plan,.tools #expand{padding:0 4px}.demoTag{padding:5px 3px}}
+@media(max-width:370px){.demo header .primary{font-size:11px;padding:0 7px}.demo header{gap:7px}}
+@media(max-width:900px){
+ #scene .demoTag{position:static;transform:none;font-size:9px;padding:6px;letter-spacing:.06em;margin-right:auto}
+}
+@media(max-width:350px){#scene .demoTag{font-size:8px;padding:5px 3px}}
